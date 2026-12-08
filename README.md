@@ -6,6 +6,9 @@
 
 # Filakit CLI
 
+> [!WARNING]
+> **Abandoned.** filakit-cli is replaced by **[filakit-rust](https://github.com/jeffersongoncalves/filakit-rust)**: the same `filakit` command as one native binary, no PHP needed, with the same `new`, `kits` and `add-repo` commands. Install it with `scoop bucket add filakit-rust https://github.com/jeffersongoncalves/filakit-rust` then `scoop install filakit-rust`, `winget install JeffersonGoncalves.FilakitRust`, or download it from its [releases](https://github.com/jeffersongoncalves/filakit-rust/releases). Run `composer global remove jeffersongoncalves/filakit-cli` first so the two `filakit` commands don't clash. This repository is archived and gets no more updates.
+
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jeffersongoncalves)
 
 <p align="center">

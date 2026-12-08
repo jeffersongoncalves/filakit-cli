@@ -5,6 +5,7 @@
     "homepage": "https://github.com/jeffersongoncalves/filakit-cli",
     "type": "project",
     "license": "MIT",
+    "abandoned": true,
     "authors": [
         {
             "name": "Jefferson Goncalves",
